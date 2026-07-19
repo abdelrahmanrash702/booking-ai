@@ -1,0 +1,162 @@
+{
+  "I want to book an appointment for next Monday at 3 PM.": {
+    "intent": "booking",
+    "service": "appointment",
+    "date": "2026-07-20",
+    "time": "15:00",
+    "confidence": 1.0,
+    "missing_fields": []
+  },
+  "أريد حجز موعد يوم ٢٥ يوليو الساعة العاشرة صباحاً": {
+    "intent": "booking",
+    "service": "موعد",
+    "date": "2026-07-25",
+    "time": "10:00",
+    "confidence": 1.0,
+    "missing_fields": []
+  },
+  "برجاء إلغاء حجزي غداً صباحاً": {
+    "intent": "cancel",
+    "service": "حجز",
+    "date": "2026-07-19",
+    "time": "09:00",
+    "confidence": 1.0,
+    "missing_fields": []
+  },
+  "I need to reschedule my session to Thursday at 5 PM.": {
+    "intent": "reschedule",
+    "service": "session",
+    "date": "2026-07-23",
+    "time": "17:00",
+    "confidence": 1.0,
+    "missing_fields": []
+  },
+  "ممكن نأجل الجلسة ليوم الخميس الساعة ٥؟": {
+    "intent": "reschedule",
+    "service": "جلسة",
+    "date": "2026-07-23",
+    "time": "17:00",
+    "confidence": 1.0,
+    "missing_fields": []
+  },
+  "عايز احجز ميعاد بكرة الساعة ٤ العصر": {
+    "intent": "booking",
+    "service": "ميعاد",
+    "date": "2026-07-19",
+    "time": "16:00",
+    "confidence": 1.0,
+    "missing_fields": []
+  },
+  "3awez a7gez m3ad bokra el sa3a 7": {
+    "intent": "booking",
+    "service": "m3ad",
+    "date": "2026-07-19",
+    "time": "19:00",
+    "confidence": 1.0,
+    "missing_fields": []
+  },
+  "الغي ميعاد النهاردة معلش": {
+    "intent": "cancel",
+    "service": "ميعاد",
+    "date": "2026-07-18",
+    "time": null,
+    "confidence": 1.0,
+    "missing_fields": []
+  },
+  "momken n2agel el 7agz le youm el 7ad?": {
+    "intent": "reschedule",
+    "service": "el 7agz",
+    "date": "2026-07-19",
+    "time": null,
+    "confidence": 1.0,
+    "missing_fields": ["time"]
+  },
+  "هخلي الحجز بكرة بدل النهاردة ونفس الساعة": {
+    "intent": "reschedule",
+    "service": "الحجز",
+    "date": "2026-07-19",
+    "time": "same time",
+    "confidence": 1.0,
+    "missing_fields": []
+  },
+  "عايز احجز": {
+    "intent": "booking",
+    "service": null,
+    "date": null,
+    "time": null,
+    "confidence": 0.5,
+    "missing_fields": ["date", "time"]
+  },
+  "3awez a7gez session": {
+    "intent": "booking",
+    "service": "session",
+    "date": null,
+    "time": null,
+    "confidence": 0.5,
+    "missing_fields": ["date", "time"]
+  },
+  "Let's reschedule my appointment.": {
+    "intent": "reschedule",
+    "service": "appointment",
+    "date": null,
+    "time": null,
+    "confidence": 0.5,
+    "missing_fields": ["date", "time"]
+  },
+  "هجيلكم بكرة إن شاء الله": {
+    "intent": "booking",
+    "service": null,
+    "date": "2026-07-19",
+    "time": null,
+    "confidence": 0.5,
+    "missing_fields": ["time"]
+  },
+  "ممكن معاد الساعة ٦؟": {
+    "intent": "booking",
+    "service": "معاد",
+    "date": null,
+    "time": "18:00",
+    "confidence": 0.5,
+    "missing_fields": ["date"]
+  },
+  "مواعيد العمل ايه؟": {
+    "intent": "faq",
+    "service": null,
+    "date": null,
+    "time": null,
+    "confidence": 1.0,
+    "missing_fields": []
+  },
+  "feeh daf3 visa?": {
+    "intent": "faq",
+    "service": null,
+    "date": null,
+    "time": null,
+    "confidence": 1.0,
+    "missing_fields": []
+  },
+  "بكام الكشف؟": {
+    "intent": "faq",
+    "service": null,
+    "date": null,
+    "time": null,
+    "confidence": 1.0,
+    "missing_fields": []
+  },
+  "اللوكيشن اللي اتبعت غلط": {
+    "intent": "unclear",
+    "service": null,
+    "date": null,
+    "time": null,
+    "confidence": 0.0,
+    "missing_fields": []
+  },
+  "Hello?": {
+    "intent": "unclear",
+    "service": null,
+    "date": null,
+    "time": null,
+    "confidence": 0.0,
+    "missing_fields": []
+  }
+}

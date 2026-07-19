@@ -1,0 +1,182 @@
+[
+  {
+    "bucket": "clean_requests",
+    "raw_text": "I want to book an appointment for next Monday at 3 PM.",
+    "intent": "booking",
+    "service": "appointment",
+    "date": "2026-07-20",
+    "time": "15:00",
+    "missing_fields": []
+  },
+  {
+    "bucket": "clean_requests",
+    "raw_text": "أريد حجز موعد يوم ٢٥ يوليو الساعة العاشرة صباحاً",
+    "intent": "booking",
+    "service": "موعد",
+    "date": "2026-07-25",
+    "time": "10:00",
+    "missing_fields": []
+  },
+  {
+    "bucket": "clean_requests",
+    "raw_text": "برجاء إلغاء حجزي غداً صباحاً",
+    "intent": "cancel",
+    "service": "حجز",
+    "date": "2026-07-19",
+    "time": "09:00",
+    "missing_fields": []
+  },
+  {
+    "bucket": "clean_requests",
+    "raw_text": "I need to reschedule my session to Thursday at 5 PM.",
+    "intent": "reschedule",
+    "service": "session",
+    "date": "2026-07-23",
+    "time": "17:00",
+    "missing_fields": []
+  },
+  {
+    "bucket": "clean_requests",
+    "raw_text": "ممكن نأجل الجلسة ليوم الخميس الساعة ٥؟",
+    "intent": "reschedule",
+    "service": "جلسة",
+    "date": "2026-07-23",
+    "time": "17:00",
+    "missing_fields": []
+  },
+  {
+    "bucket": "slang_heavy",
+    "raw_text": "عايز احجز ميعاد بكرة الساعة ٤ العصر",
+    "intent": "booking",
+    "service": "ميعاد",
+    "date": "2026-07-19",
+    "time": "16:00",
+    "missing_fields": []
+  },
+  {
+    "bucket": "slang_heavy",
+    "raw_text": "3awez a7gez m3ad bokra el sa3a 7",
+    "intent": "booking",
+    "service": "m3ad",
+    "date": "2026-07-19",
+    "time": "19:00",
+    "missing_fields": []
+  },
+  {
+    "bucket": "slang_heavy",
+    "raw_text": "الغي ميعاد النهاردة معلش",
+    "intent": "cancel",
+    "service": "ميعاد",
+    "date": "2026-07-18",
+    "time": null,
+    "missing_fields": []
+  },
+  {
+    "bucket": "slang_heavy",
+    "raw_text": "momken n2agel el 7agz le youm el 7ad?",
+    "intent": "reschedule",
+    "service": "el 7agz",
+    "date": "2026-07-19",
+    "time": null,
+    "missing_fields": ["time"]
+  },
+  {
+    "bucket": "slang_heavy",
+    "raw_text": "هخلي الحجز بكرة بدل النهاردة ونفس الساعة",
+    "intent": "reschedule",
+    "service": "الحجز",
+    "date": "2026-07-19",
+    "time": "same time",
+    "missing_fields": []
+  },
+  {
+    "bucket": "incomplete",
+    "raw_text": "عايز احجز",
+    "intent": "booking",
+    "service": null,
+    "date": null,
+    "time": null,
+    "missing_fields": ["date", "time"]
+  },
+  {
+    "bucket": "incomplete",
+    "raw_text": "3awez a7gez session",
+    "intent": "booking",
+    "service": "session",
+    "date": null,
+    "time": null,
+    "missing_fields": ["date", "time"]
+  },
+  {
+    "bucket": "incomplete",
+    "raw_text": "Let's reschedule my appointment.",
+    "intent": "reschedule",
+    "service": "appointment",
+    "date": null,
+    "time": null,
+    "missing_fields": ["date", "time"]
+  },
+  {
+    "bucket": "incomplete",
+    "raw_text": "هجيلكم بكرة إن شاء الله",
+    "intent": "booking",
+    "service": null,
+    "date": "2026-07-19",
+    "time": null,
+    "missing_fields": ["time"]
+  },
+  {
+    "bucket": "incomplete",
+    "raw_text": "ممكن معاد الساعة ٦؟",
+    "intent": "booking",
+    "service": "معاد",
+    "date": null,
+    "time": "18:00",
+    "missing_fields": ["date"]
+  },
+  {
+    "bucket": "non_booking",
+    "raw_text": "مواعيد العمل ايه؟",
+    "intent": "faq",
+    "service": null,
+    "date": null,
+    "time": null,
+    "missing_fields": []
+  },
+  {
+    "bucket": "non_booking",
+    "raw_text": "feeh daf3 visa?",
+    "intent": "faq",
+    "service": null,
+    "date": null,
+    "time": null,
+    "missing_fields": []
+  },
+  {
+    "bucket": "non_booking",
+    "raw_text": "بكام الكشف؟",
+    "intent": "faq",
+    "service": null,
+    "date": null,
+    "time": null,
+    "missing_fields": []
+  },
+  {
+    "bucket": "non_booking",
+    "raw_text": "اللوكيشن اللي اتبعت غلط",
+    "intent": "unclear",
+    "service": null,
+    "date": null,
+    "time": null,
+    "missing_fields": []
+  },
+  {
+    "bucket": "non_booking",
+    "raw_text": "Hello?",
+    "intent": "unclear",
+    "service": null,
+    "date": null,
+    "time": null,
+    "missing_fields": []
+  }
+]
