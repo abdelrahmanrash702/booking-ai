@@ -1,0 +1,15 @@
+{
+  "default_service_id": 1,
+  "services": [
+    {
+      "id": 1,
+      "name": "General Consultation",
+      "duration_minutes": 30
+    },
+    {
+      "id": 2,
+      "name": "Deep Dive",
+      "duration_minutes": 60
+    }
+  ]
+}

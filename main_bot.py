@@ -32,10 +32,11 @@ def chat_loop():
             print("Bot: Sorry, I couldn't process that. Please try again.")
             continue
 
-        # 4. Merge logic
+        # 4. Merge logic (Correctly aligned now!)
         if state.current_request:
             for field, value in new_data.model_dump().items():
-                if value:
+                # Check for 'is not None' so empty lists [] can overwrite old data!
+                if value is not None:
                     setattr(state.current_request, field, value)
         else:
             state.current_request = new_data
@@ -46,8 +47,7 @@ def chat_loop():
             question = generate_clarification(missing)
             print(f"Bot: {question}")
         else:
-            print(
-                f"Bot: Perfect! Booking confirmed for {state.current_request.date} at {state.current_request.time} for {state.current_request.service}.")
+            print(f"Bot: Perfect! Booking confirmed for {state.current_request.date} at {state.current_request.time} for {state.current_request.service}.")
             state.current_request = None
 
 
