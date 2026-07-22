@@ -1,0 +1,21 @@
+{
+  "business_id": 1,
+  "business_name": "Clinic / Salon Pilot",
+  "owner_chat_id": "OWNER_CHAT_123",
+  "summary_send_time": "20:00",
+  "timezone": "Africa/Cairo",
+  "working_hours": {
+    "start": "09:00",
+    "end": "17:00"
+  },
+  "services": {
+    "1": {
+      "name": "Standard Consultation",
+      "duration_minutes": 30
+    },
+    "2": {
+      "name": "Extended Session",
+      "duration_minutes": 60
+    }
+  }
+}
